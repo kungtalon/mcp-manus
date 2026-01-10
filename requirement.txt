@@ -1,0 +1,32 @@
+课程要求：
+MCP /A2A双协议：深挖协议底层逻辑
+深入MCP、A2A、虚拟机沙箱等核心技术与协议，让你掌握Agent“如何协同”的核心逻辑，从“单智能体”到“分布式协作”无缝进阶，解决企业级开发中的工具标准化与分布式协作痛点。
+
+工程化标准：从需求设计到部署全流程
+拆解任务、设计Agent工作流、全栈工程前后端落地、保障系统稳定性与高可用性。深入Browser Use+Playwright底层逻辑，实战网页自动操作与爬取，结合ReACT和思维链(CoT) ，构建全局优化的智能解决方案。
+
+多模态打通：多模态大模型深度融合
+无缝衔接OpenAI与DeepSeek等多种大模型，掌握Prompt工程，了解不同Agent的Prompt编写技巧，实现文件、图片、视频、压缩包、文档、网络搜索等。通过跨模态融合技术，赋予Agent强大处理能力，高效完成复杂任务。
+
+课程目标：
+目标1. 设计并实现分布式Agent网络，完成任务的自主规划与分配，提升系统的可扩展性与高可用性。
+核心内容
+- 分布式Agent的概念与架构设计
+- Agent分布式节点的设计与开发
+- 基于A2A协议构建分布式Agent网络
+- Agent流式输出与多模态输入输出功能的设计与实现
+- 任务自主规划与分配机制
+- 分布式Agent的通信与同步机制
+- DeepSeek与GPT模型对接
+- 多Agent编排和ReACTAgent创建
+
+目标2. 掌握多Agent协作的关键技术，包括MCP与A2A协议，实现Agent之间的高效通信与协作。
+核心内容
+- MCP协议的原理与应用场景
+- MCP服务集成:Python解释器、文件写入、网络搜索等Jjina.ai搜索基座与MCP集成，实现高效网页数据采集
+- A2A协议的原理与多Agent协作机制
+- A2A协议与FastAPI集成,发布轻量级Agent
+- AgentCard:利用智能体名片快速发现和选择合适的智能体进行协作
+- Browser Use框架与MCP集成，实现浏览器自动化操作
+实战案例
+Claude对接自定义MCP服务实现Python执行与检索服务 .基于ReACT+BrowserUse MCP实现AI爬出采集任意网站数据.ReACT智能体对接自定义MCP服务实现DeepSearch深度检索功能.基于A2A协议调用DeepSearch与AutoGLM实现多Agent协作.基于ReACT+BrowserUseMCP实现自动购物比价功能(复刻AutoGLM) .基于A2A协议构建本地/云端多Agent协作系统实现PPT等文档一键生成
